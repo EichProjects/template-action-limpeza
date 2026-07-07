@@ -6,3 +6,6 @@ runs:
     - name: Limpar workspace
       shell: bash
       run: rm -rf ${{ github.workspace }}/*
+    - name: Limpar Imagens Container
+      shell: bash
+      run: docker image prune -f
